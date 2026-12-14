@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>COGU 페이백 · 거래소 수수료 페이백 비교</title>
+  <meta name="description" content="거래소별 수수료 페이백, 실제 수수료, 레퍼럴 코드와 가입·확인 방법을 한눈에 비교하세요." />
+  <meta property="og:title" content="COGU 페이백 · 거래소 수수료 페이백 비교" />
+  <meta property="og:description" content="같은 거래, 수수료는 덜 내세요. 거래소별 페이백과 실제 수수료를 한눈에." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2321d07a'/%3E%3Cpath d='M44 22a14 14 0 1 0 0 20' stroke='%230b0f14' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="/style.css?v=1" />
+  <script>try{var t=localStorage.getItem('pb-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <div id="notice" class="notice" hidden></div>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#/" aria-label="홈"><span class="logo-mark" aria-hidden="true">C</span><span id="brand">COGU 페이백</span></a>
+      <nav class="nav" id="nav" aria-label="주 메뉴">
+        <a href="#/" data-nav="home">거래소 혜택</a>
+        <a href="#/change" data-nav="change">레퍼럴 변경</a>
+        <a href="#/events" data-nav="events">이벤트</a>
+        <a href="#/payback" data-nav="payback">페이백·확인</a>
+        <a href="#/support" data-nav="support">고객센터</a>
+      </nav>
+      <div class="top-act">
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="밝게·어둡게 바꾸기">◐</button>
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"><div class="loading"><span></span><span></span><span></span></div></main>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div><b id="footBrand">COGU 페이백</b><p id="footTag" class="muted"></p></div>
+      <nav class="foot-nav" aria-label="바닥 메뉴"><a href="#/">거래소 혜택</a><a href="#/change">레퍼럴 변경</a><a href="#/events">이벤트</a><a href="#/payback">페이백·확인</a><a href="#/support">고객센터</a></nav>
+      <div class="foot-legal muted">
+        <p>가상자산 선물·레버리지 거래는 원금 손실 위험이 커요. 투자 판단과 책임은 본인에게 있어요.</p>
+        <p>저희는 비밀번호, OTP·인증번호, API 비밀키를 절대 묻지 않아요. 수수료·페이백·이벤트 조건은 거래소 정책에 따라 바뀔 수 있어요.</p>
+        <p id="footMail"></p>
+        <p>© <span id="year"></span> <span id="footBrand2">COGU 페이백</span></p>
+      </div>
+    </div>
+  </footer>
+  <div class="help" id="help">
+    <div class="help-panel" id="helpPanel" hidden role="dialog" aria-label="문의하기"></div>
+    <button type="button" class="help-btn" id="helpBtn" aria-expanded="false" aria-controls="helpPanel">💬 도움이 필요하세요?</button>
+  </div>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script type="module" src="/app.js?v=1"></script>
+</body>
+</html>
